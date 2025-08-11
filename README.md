@@ -1,2 +1,2 @@
 # account-delete
-Page to delete account
+Ця сторінка допоможе вам видалити аккаунт на Movna Academy
